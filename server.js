@@ -29,3 +29,8 @@ app.get("/api/protected", protect, (req, res) => {
     user: req.user
   });
 });
+
+
+app.post("/debug", (req, res) => {
+  res.send("DEBUG WORKING");
+});
